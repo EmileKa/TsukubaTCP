@@ -1,0 +1,10 @@
+build/
+cmake-cache/
+results/
+
+*.tr
+*.pcap
+
+.DS_Store
+__pycache__/
+*.pyc

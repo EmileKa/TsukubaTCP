@@ -1,0 +1,45 @@
+timestamp_s,link_type,node1,node2,event
+0.000,ground,POLAR-A01,Ground Station,up
+0.000,ground,POLAR-A02,Ground Station,up
+0.000,ground,POLAR-A03,Ground Station,up
+0.000,ground,POLAR-A04,Ground Station,up
+0.000,ground,POLAR-A05,Ground Station,up
+0.000,ground,POLAR-A06,Ground Station,up
+0.000,ground,POLAR-A07,Ground Station,up
+0.000,ground,POLAR-A08,Ground Station,up
+0.000,ground,POLAR-B01,Ground Station,up
+0.000,ground,POLAR-B02,Ground Station,up
+0.000,ground,POLAR-B03,Ground Station,up
+0.000,ground,POLAR-B04,Ground Station,up
+0.000,ground,POLAR-B05,Ground Station,up
+0.000,ground,POLAR-B06,Ground Station,up
+0.000,ground,POLAR-B07,Ground Station,up
+0.000,ground,POLAR-B08,Ground Station,up
+0.000,isl,POLAR-A01,POLAR-A08,up
+0.000,isl,POLAR-A01,POLAR-A02,up
+0.000,isl,POLAR-A01,POLAR-B08,up
+0.000,isl,POLAR-A01,POLAR-B01,up
+0.000,isl,POLAR-A02,POLAR-A03,up
+0.000,isl,POLAR-A03,POLAR-A04,up
+0.000,isl,POLAR-A04,POLAR-A05,up
+0.000,isl,POLAR-A04,POLAR-B04,up
+0.000,isl,POLAR-A05,POLAR-A06,up
+0.000,isl,POLAR-A05,POLAR-B04,up
+0.000,isl,POLAR-A05,POLAR-B05,up
+0.000,isl,POLAR-A06,POLAR-A07,up
+0.000,isl,POLAR-A07,POLAR-A08,up
+0.000,isl,POLAR-A08,POLAR-B08,up
+0.000,isl,POLAR-B01,POLAR-B08,up
+0.000,isl,POLAR-B01,POLAR-B02,up
+0.000,isl,POLAR-B02,POLAR-B03,up
+0.000,isl,POLAR-B03,POLAR-B04,up
+0.000,isl,POLAR-B04,POLAR-B05,up
+0.000,isl,POLAR-B05,POLAR-B06,up
+0.000,isl,POLAR-B06,POLAR-B07,up
+0.000,isl,POLAR-B07,POLAR-B08,up
+138.879,isl,POLAR-A05,POLAR-B05,down
+140.371,isl,POLAR-A01,POLAR-B01,down
+141.504,isl,POLAR-A01,POLAR-B07,up
+143.988,isl,POLAR-A05,POLAR-B03,up
+298.191,isl,POLAR-A08,POLAR-B07,up
+299.176,isl,POLAR-A04,POLAR-B03,up
